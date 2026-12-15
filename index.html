@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Yeh viewport tag mobile responsiveness ke liye zaroori hai -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creative Technology Department | Air University</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="site-header">
+    <a href="#home" class="brand">Creative Technology</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#programs">Academic Programs</a></li>
+        <li><a href="#faculty">Faculty</a></li>
+        <li><a href="#admission">Admission Inquiry</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== SECTION 1: HOME ===== -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Welcome to the Department of Creative Technology</h1>
+        <p>
+          We bring art and technology together. Our students learn to design,
+          code and build digital experiences, from games and animation to
+          interactive media and AI-powered creative tools.
+        </p>
+        <a href="#admission" class="btn">Send an admission inquiry</a>
+      </div>
+      <div class="hero-card">
+        <h2>Why study here?</h2>
+        <ul>
+          <li>Hands-on labs and studio projects</li>
+          <li>Industry-focused curriculum</li>
+          <li>Experienced and supportive faculty</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 2: ACADEMIC PROGRAMS ===== -->
+    <section id="programs" class="section">
+      <h2>Academic Programs</h2>
+      <p class="section-intro">Choose the path that matches your creative and technical interests.</p>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="images/program-1.svg" alt="Digital Media program">
+          <div class="card-body">
+            <h3>BS Digital Media</h3>
+            <p>Learn graphic design, video production and interactive storytelling for modern digital platforms.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/program-2.svg" alt="Game Development program">
+          <div class="card-body">
+            <h3>BS Game Development</h3>
+            <p>Build games from idea to release using programming, 2D/3D design and game engines.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/program-3.svg" alt="Animation and VFX program">
+          <div class="card-body">
+            <h3>BS Animation &amp; VFX</h3>
+            <p>Create 2D and 3D animation and visual effects for films, advertising and online media.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 3: FACULTY MEMBERS ===== -->
+    <section id="faculty" class="section section-tint">
+      <h2>Faculty Members</h2>
+      <p class="section-intro">Meet the people who guide our students.</p>
+
+      <div class="grid grid-4">
+        <!-- TODO: Naam aur image apni asli faculty ke hisaab se badal lein -->
+        <article class="person">
+          <img src="images/faculty-1.svg" alt="Dean">
+          <h3>Dr. Dean Name</h3>
+          <p>Dean</p>
+        </article>
+
+        <article class="person">
+          <img src="images/faculty-2.svg" alt="Head of Department">
+          <h3>Dr. HoD Name</h3>
+          <p>Head of Department (HoD)</p>
+        </article>
+
+        <article class="person">
+          <img src="images/faculty-3.svg" alt="Favourite faculty member">
+          <h3>Favourite Teacher Name</h3>
+          <p>Favourite Faculty Member</p>
+        </article>
+
+        <article class="person">
+          <img src="images/faculty-4.svg" alt="Class Advisor">
+          <h3>Class Advisor Name</h3>
+          <p>Class Advisor</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 4: ADMISSION INQUIRY (5 fields only) ===== -->
+    <section id="admission" class="section">
+      <h2>Admission Inquiry</h2>
+      <p class="section-intro">Fill in the form and the department will get back to you.</p>
+
+      <form id="inquiryForm" class="form" novalidate>
+
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="e.g. Ali Ahmed">
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="e.g. ali@gmail.com">
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="field">
+          <label for="mobile">Mobile Number</label>
+          <input type="tel" id="mobile" name="mobile" placeholder="e.g. 03001234567" maxlength="11">
+          <span class="error" id="mobileError"></span>
+        </div>
+
+        <div class="field">
+          <label for="program">Select Academic Program</label>
+          <select id="program" name="program">
+            <option value="">-- Select a program --</option>
+            <option value="Digital Media">BS Digital Media</option>
+            <option value="Game Development">BS Game Development</option>
+            <option value="Animation & VFX">BS Animation &amp; VFX</option>
+          </select>
+          <span class="error" id="programError"></span>
+        </div>
+
+        <div class="field">
+          <label for="description">Inquiry Description</label>
+          <textarea id="description" name="description" rows="4" placeholder="Write your question here"></textarea>
+          <span class="error" id="descriptionError"></span>
+        </div>
+
+        <button type="submit" class="btn">Submit inquiry</button>
+        <p id="successMessage" class="success" role="status"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Department of Creative Technology, Air University Islamabad</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
